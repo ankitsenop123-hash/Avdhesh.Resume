@@ -1,2 +1,2 @@
 # Avdhesh.Resume
-This my first repository.
+My name is Avdesh sen, I currently studying coding. so, thisy first Prosperity 
