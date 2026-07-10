@@ -1,0 +1,38 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-
+
+family:'Poppins',sans-
+
+serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+/* Header */
+
+header{
+    width:100%;
+    padding:20px 10%;
+    display:flex;
+    justify-content:space-
+
+between;
+    align-items:center;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    margin-left:50px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
